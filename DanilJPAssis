@@ -1,0 +1,24 @@
+meu-site/
+├── index.html
+├── style.css
+└── script.js
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Bem-vindo ao meu site!</h1>
+  <p>Em construção 🚧</p>
+  <script src="script.js"></script>
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  text-align: center;
+  padding: 50px;
+}
+console.log("Site carregado com sucesso!");
